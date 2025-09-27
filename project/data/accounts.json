@@ -1,0 +1,90 @@
+{
+  "a3e18845-c3ae-443b-9e54-e6ae3b37d9e0": {
+    "account_id": "a3e18845-c3ae-443b-9e54-e6ae3b37d9e0",
+    "user_id": "345954b9-f68f-4016-a0f2-efcb81b0cfe0",
+    "account_number": "1975737238",
+    "account_type": "savings",
+    "balance": 2000.0,
+    "created_at": "2025-07-08T22:13:38.716333",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  },
+  "f504fb42-2b8d-4cd9-af0b-bc92ebea22a0": {
+    "account_id": "f504fb42-2b8d-4cd9-af0b-bc92ebea22a0",
+    "user_id": "a9595f55-f976-4fd7-a7f7-67236d973c88",
+    "account_number": "9383943438",
+    "account_type": "business",
+    "balance": 5000.0,
+    "created_at": "2025-07-09T01:21:32.465195",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  },
+  "9b5e3333-b219-4e28-b77a-31ae01fac475": {
+    "account_id": "9b5e3333-b219-4e28-b77a-31ae01fac475",
+    "user_id": "81cb4c64-b1ea-457c-b929-25b91646c3d7",
+    "account_number": "7752975816",
+    "account_type": "business",
+    "balance": 8800.0,
+    "created_at": "2025-07-09T15:31:54.661514",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  },
+  "f88dc09b-36ce-4482-bed5-89640702862a": {
+    "account_id": "f88dc09b-36ce-4482-bed5-89640702862a",
+    "user_id": "4f887550-9eab-488d-936a-4fa09bb70db6",
+    "account_number": "3090610048",
+    "account_type": "business",
+    "balance": 66600.0,
+    "created_at": "2025-07-10T00:38:26.123416",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  },
+  "eff6ea8c-9511-4d3d-85c1-862990024139": {
+    "account_id": "eff6ea8c-9511-4d3d-85c1-862990024139",
+    "user_id": "ef1daaff-3f49-46b8-b795-cd0913c91604",
+    "account_number": "2010476972",
+    "account_type": "checking",
+    "balance": 78300.0,
+    "created_at": "2025-07-10T12:40:55.106987",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  },
+  "ebb32f58-0d43-4183-b1b4-1dc716a75ca6": {
+    "account_id": "ebb32f58-0d43-4183-b1b4-1dc716a75ca6",
+    "user_id": "97e87a17-9723-47a1-88e3-2c9e62c57eb2",
+    "account_number": "4651880589",
+    "account_type": "savings",
+    "balance": 98900.0,
+    "created_at": "2025-07-10T12:47:02.129477",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  },
+  "5fd8f592-a143-4058-af1c-501f54f129c0": {
+    "account_id": "5fd8f592-a143-4058-af1c-501f54f129c0",
+    "user_id": "3320ac99-2823-4445-881c-1dd725a4539a",
+    "account_number": "4634399391",
+    "account_type": "savings",
+    "balance": 87800.0,
+    "created_at": "2025-07-10T14:45:26.256626",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  },
+  "f2ea5574-f3c9-4683-99b5-e175a7a3fa84": {
+    "account_id": "f2ea5574-f3c9-4683-99b5-e175a7a3fa84",
+    "user_id": "fe5f43f9-7128-44b4-abe1-87186cec8b91",
+    "account_number": "6149554784",
+    "account_type": "savings",
+    "balance": 9000.0,
+    "created_at": "2025-07-15T15:24:43.759654",
+    "is_active": true,
+    "daily_transaction_limit": 50000.0,
+    "monthly_transaction_limit": 500000.0
+  }
+}
